@@ -1,0 +1,4 @@
+.env
+content/*/build/
+content/queue/
+*.tmp

@@ -1,0 +1,7 @@
+5 things every ChatGPT prompt needs: a role, the context, the exact task, the format you want back, and the limits.
+
+"Write a job post" gets you mush. "You're a friendly HR manager. We're a 5-person design studio hiring a part-time bookkeeper. Write a job post: short paragraphs, then a bullet list of duties, under 200 words" gets you something you can actually use.
+
+Which AI tool do you use most, ChatGPT, Claude or Gemini? Tell me in the comments.
+
+#chatgpt #aitools #promptengineering #ai #productivity

@@ -1,0 +1,95 @@
+{
+  "timezone": "Asia/Kolkata",
+  "note": "Only items with approved:true are ever published.",
+  "items": [
+    {
+      "id": "d1-story-0830",
+      "time": "08:30",
+      "type": "STORY",
+      "media": [
+        "content/day1/stories/0830_quiz.jpg"
+      ],
+      "date": "2026-12-12",
+      "approved": true
+    },
+    {
+      "id": "d1-reel-0900",
+      "time": "09:00",
+      "type": "REELS",
+      "media": [
+        "content/day1/reel1_50_30_20.mp4"
+      ],
+      "caption": "Earn ₹50,000 or $3,000 a month? Half covers needs, 30% is for wants, 20% goes to future you.\n\nIt's the simplest budget I know that actually sticks. Rent, groceries and bills first. Netflix and dinners out second. And the 20% moves to savings on payday, before you can touch it.\n\nOn ₹50,000 that's ₹10,000 saved. On $3,000 it's $600. Every month.\n\nSave this for payday and send it to the friend who's broke by the 20th.\n\n#personalfinance #budgeting #moneytips #savingmoney #financetips",
+      "date": "2026-12-12",
+      "approved": true
+    },
+    {
+      "id": "d1-post-1230",
+      "time": "12:30",
+      "type": "CAROUSEL",
+      "media": [
+        "content/day1/post1/1.jpg",
+        "content/day1/post1/2.jpg",
+        "content/day1/post1/3.jpg"
+      ],
+      "caption": "Recruiters give a resume about 7 seconds on the first pass. Here's what to keep and what to cut.\n\nKeep it to 1 or 2 pages, tailored to the job, and make every line earn its place. Recruiters skim; they do not read. Lead every bullet with a number. Drop the photo, the objective line and \"references available\".\n\nWorks for a job in Bengaluru or Boston. Save it before you hit apply.\n\n#resumetips #jobsearch #careeradvice #jobhunting #interviewtips",
+      "date": "2026-12-12",
+      "approved": true
+    },
+    {
+      "id": "d1-story-1300",
+      "time": "13:00",
+      "type": "STORY",
+      "media": [
+        "content/day1/stories/1300_reshare.jpg"
+      ],
+      "date": "2026-12-12",
+      "approved": true
+    },
+    {
+      "id": "d1-reel-1500",
+      "time": "15:00",
+      "type": "REELS",
+      "media": [
+        "content/day1/reel2_eisenhower.mp4"
+      ],
+      "caption": "3 boxes decide if your day was wasted. Urgent and important: do it now. Important, not urgent: put it on the calendar.\n\nUrgent but not important? Hand it off. Neither? Delete it, today, without guilt, because nobody will notice it is gone. Most of my Mondays used to live in those last 2 boxes.\n\nTry it on tomorrow's list and tell me which box was fullest.\n\n#productivity #timemanagement #eisenhowermatrix #worksmarter #productivitytips",
+      "date": "2026-12-12",
+      "approved": true
+    },
+    {
+      "id": "d1-post-1800",
+      "time": "18:00",
+      "type": "CAROUSEL",
+      "media": [
+        "content/day1/post2/1.jpg",
+        "content/day1/post2/2.jpg",
+        "content/day1/post2/3.jpg"
+      ],
+      "caption": "Copying other freelancers' rates is how you stay underpaid. Work it out in 5 steps instead.\n\nAdd up your costs: tools, tax, insurance, software. Pick the income you want to take home. Then divide by the hours you can really bill, which is never all 40, because admin and finding clients eat the rest. Add a buffer. Review it every year.\n\nFreelancers in India and the US, how did you set your first rate? Tell me below.\n\n#freelancing #freelancer #freelancetips #pricing #sidehustle",
+      "date": "2026-12-12",
+      "approved": true
+    },
+    {
+      "id": "d1-reel-2030",
+      "time": "20:30",
+      "type": "REELS",
+      "media": [
+        "content/day1/reel3_ai_prompts.mp4"
+      ],
+      "caption": "5 things every ChatGPT prompt needs: a role, the context, the exact task, the format you want back, and the limits.\n\n\"Write a job post\" gets you mush. \"You're a friendly HR manager. We're a 5-person design studio hiring a part-time bookkeeper. Write a job post: short paragraphs, then a bullet list of duties, under 200 words\" gets you something you can actually use.\n\nWhich AI tool do you use most, ChatGPT, Claude or Gemini? Tell me in the comments.\n\n#chatgpt #aitools #promptengineering #ai #productivity",
+      "date": "2026-12-12",
+      "approved": true
+    },
+    {
+      "id": "d1-story-2130",
+      "time": "21:30",
+      "type": "STORY",
+      "media": [
+        "content/day1/stories/2130_question.jpg"
+      ],
+      "date": "2026-12-12",
+      "approved": true
+    }
+  ]
+}

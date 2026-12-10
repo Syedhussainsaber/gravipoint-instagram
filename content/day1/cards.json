@@ -1,0 +1,97 @@
+[
+ {
+  "type": "reelhook",
+  "out": "content/day1/build/r1_hook.png",
+  "tag": "Money",
+  "title": "Where your **salary** should go",
+  "sub": "The 50/30/20 rule, in rupees or dollars"
+ },
+ {
+  "type": "reelhook",
+  "out": "content/day1/build/r2_hook.png",
+  "tag": "Productivity",
+  "title": "**3 boxes** decide if your day was wasted",
+  "sub": "The Eisenhower matrix in 15 seconds"
+ },
+ {
+  "type": "reelhook",
+  "out": "content/day1/build/r3_hook.png",
+  "tag": "AI",
+  "title": "Nobody tells you ChatGPT needs these **5 things**",
+  "size": 104
+ },
+ {
+  "type": "reelend",
+  "out": "content/day1/build/reel_end.png"
+ },
+ {
+  "type": "cover",
+  "out": "content/day1/build/p1_1.png",
+  "tag": "Career",
+  "title": "Your resume gets **7 seconds.**",
+  "sub": "What to keep, and what to cut, before you hit apply."
+ },
+ {
+  "type": "cta",
+  "out": "content/day1/build/p1_3.png",
+  "share": "Send it to a friend who is job hunting"
+ },
+ {
+  "type": "cover",
+  "out": "content/day1/build/p2_1.png",
+  "tag": "Freelance",
+  "title": "Stop copying other freelancers' **rates.**",
+  "sub": "Work your rate backwards from what you need to earn.",
+  "size": 100
+ },
+ {
+  "type": "cta",
+  "out": "content/day1/build/p2_3.png",
+  "share": "Send it to a freelancer friend"
+ },
+ {
+  "type": "story",
+  "out": "content/day1/build/s1.png",
+  "tag": "Quick quiz",
+  "title": "How much of your pay should go to **savings?**",
+  "options": [
+   "10%",
+   "20%",
+   "30%"
+  ],
+  "sub": "The answer is in today's money reel"
+ },
+ {
+  "type": "story",
+  "out": "content/day1/build/s3.png",
+  "tag": "Ask me",
+  "title": "What's one **money habit** you want to fix?",
+  "sub": "Best answers become tomorrow's posts",
+  "options": [
+   "Reply to this story and tell me"
+  ]
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day1/build/r1_frame.png",
+  "title": "Where your **salary** should go"
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day1/build/r2_frame.png",
+  "title": "**3 boxes** decide if your day was wasted"
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day1/build/r3_frame.png",
+  "title": "ChatGPT needs these **5 things**"
+ },
+ {
+  "type": "story",
+  "out": "content/day1/build/s2.png",
+  "tag": "New post",
+  "title": "Your resume gets **7 seconds.**",
+  "img": "content/day1/post1/2.jpg",
+  "size": 80
+ }
+]
