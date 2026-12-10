@@ -1,0 +1,85 @@
+[
+ {
+  "type": "reelend",
+  "out": "content/day7/build/reel_end.png"
+ },
+ {
+  "type": "reelhook",
+  "out": "content/day7/build/r1_hook.png",
+  "tag": "Money",
+  "title": "Build your money **in this order**"
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day7/build/r1_frame.png",
+  "title": "The money **pyramid**"
+ },
+ {
+  "type": "reelhook",
+  "out": "content/day7/build/r2_hook.png",
+  "tag": "Productivity",
+  "title": "Do this **every Friday**"
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day7/build/r2_frame.png",
+  "title": "The **weekly review** in 5 steps"
+ },
+ {
+  "type": "reelhook",
+  "out": "content/day7/build/r3_hook.png",
+  "tag": "Food",
+  "title": "Meal prep Sunday in **5 steps**"
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day7/build/r3_frame.png",
+  "title": "Meal prep Sunday in **5 steps**"
+ },
+ {
+  "type": "cover",
+  "out": "content/day7/build/p1_1.png",
+  "tag": "Money",
+  "title": "Money terms, **made simple**",
+  "sub": "Gross pay, net pay, APR and more, in plain words."
+ },
+ {
+  "type": "cta",
+  "out": "content/day7/build/p1_3.png",
+  "share": "Send it to a friend starting their first job"
+ },
+ {
+  "type": "cover",
+  "out": "content/day7/build/p2_1.png",
+  "tag": "Spreadsheets",
+  "title": "6 spreadsheet functions **worth knowing**",
+  "sub": "SUM to XLOOKUP, each with an example."
+ },
+ {
+  "type": "cta",
+  "out": "content/day7/build/p2_3.png",
+  "share": "Send it to a colleague who still adds by hand"
+ },
+ {
+  "type": "story",
+  "out": "content/day7/build/s1.png",
+  "tag": "Quick quiz",
+  "title": "What should come **first?**",
+  "options": [
+   "Investing",
+   "Emergency fund",
+   "Paying off all debt"
+  ],
+  "sub": "The answer is in today's money reel"
+ },
+ {
+  "type": "story",
+  "out": "content/day7/build/s3.png",
+  "tag": "Ask me",
+  "options": [
+   "Reply to this story and tell me"
+  ],
+  "title": "What topic should we **cover next week?**",
+  "sub": "Reply and your idea could be next"
+ }
+]

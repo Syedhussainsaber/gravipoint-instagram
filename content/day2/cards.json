@@ -1,0 +1,84 @@
+[
+ {
+  "type": "reelend",
+  "out": "content/day2/build/reel_end.png"
+ },
+ {
+  "type": "reelhook",
+  "out": "content/day2/build/r1_hook.png",
+  "tag": "Money",
+  "title": "4 money myths that keep you **broke**"
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day2/build/r1_frame.png",
+  "title": "4 money myths, **busted**"
+ },
+ {
+  "type": "reelhook",
+  "out": "content/day2/build/r2_hook.png",
+  "tag": "Productivity",
+  "title": "9 ways to stop **procrastinating** today"
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day2/build/r2_frame.png",
+  "title": "**9 ways** to stop procrastinating"
+ },
+ {
+  "type": "reelhook",
+  "out": "content/day2/build/r3_hook.png",
+  "tag": "Online safety",
+  "title": "5 signs that email is a **scam**"
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day2/build/r3_frame.png",
+  "title": "Spot a **phishing** email"
+ },
+ {
+  "type": "cover",
+  "out": "content/day2/build/p1_1.png",
+  "tag": "Career",
+  "title": "Ace your next **job interview**",
+  "sub": "5 steps, from research to the thank-you email."
+ },
+ {
+  "type": "cta",
+  "out": "content/day2/build/p1_3.png",
+  "share": "Send it to a friend with an interview coming up"
+ },
+ {
+  "type": "cover",
+  "out": "content/day2/build/p2_1.png",
+  "tag": "Side hustle",
+  "title": "Launch a **side hustle** in 5 steps",
+  "sub": "Start small, test it, then grow what works."
+ },
+ {
+  "type": "cta",
+  "out": "content/day2/build/p2_3.png",
+  "share": "Send it to the friend who keeps talking about starting something"
+ },
+ {
+  "type": "story",
+  "out": "content/day2/build/s1.png",
+  "tag": "Quick quiz",
+  "title": "True or false: you should start saving **once you earn more.**",
+  "options": [
+   "True",
+   "False"
+  ],
+  "sub": "The answer is in today's money reel"
+ },
+ {
+  "type": "story",
+  "out": "content/day2/build/s3.png",
+  "tag": "Ask me",
+  "options": [
+   "Reply to this story and tell me"
+  ],
+  "title": "What's the one task you keep **putting off?**",
+  "sub": "Reply and I'll suggest a 2-minute start"
+ }
+]

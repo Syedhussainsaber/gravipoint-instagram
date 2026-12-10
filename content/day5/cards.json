@@ -1,0 +1,86 @@
+[
+ {
+  "type": "reelend",
+  "out": "content/day5/build/reel_end.png"
+ },
+ {
+  "type": "reelhook",
+  "out": "content/day5/build/r1_hook.png",
+  "tag": "Money",
+  "title": "8 money habits that build **financial calm**"
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day5/build/r1_frame.png",
+  "title": "**8 money habits** for calm"
+ },
+ {
+  "type": "reelhook",
+  "out": "content/day5/build/r2_hook.png",
+  "tag": "Learning",
+  "title": "Learn **any skill** in 5 stages"
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day5/build/r2_frame.png",
+  "title": "Learn any skill in **5 stages**"
+ },
+ {
+  "type": "reelhook",
+  "out": "content/day5/build/r3_hook.png",
+  "tag": "Wellbeing",
+  "title": "4 sleep myths you **still believe**"
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day5/build/r3_frame.png",
+  "title": "4 sleep myths, **busted**"
+ },
+ {
+  "type": "cover",
+  "out": "content/day5/build/p1_1.png",
+  "tag": "Career",
+  "title": "Climb the **career ladder**, one rung at a time",
+  "sub": "Learn, deliver, lead, shape, mentor.",
+  "size": 100
+ },
+ {
+  "type": "cta",
+  "out": "content/day5/build/p1_3.png",
+  "share": "Send it to a friend chasing a promotion"
+ },
+ {
+  "type": "cover",
+  "out": "content/day5/build/p2_1.png",
+  "tag": "Freelance",
+  "title": "Should you **go freelance?**",
+  "sub": "Answer 3 questions before you quit."
+ },
+ {
+  "type": "cta",
+  "out": "content/day5/build/p2_3.png",
+  "share": "Send it to the friend who wants to quit their job"
+ },
+ {
+  "type": "story",
+  "out": "content/day5/build/s1.png",
+  "tag": "Quick quiz",
+  "title": "When should you **pay yourself** first?",
+  "options": [
+   "On payday",
+   "End of the month",
+   "When there's money left"
+  ],
+  "sub": "The answer is in today's money reel"
+ },
+ {
+  "type": "story",
+  "out": "content/day5/build/s3.png",
+  "tag": "Ask me",
+  "options": [
+   "Reply to this story and tell me"
+  ],
+  "title": "What skill do you want to **learn in 2027?**",
+  "sub": "Reply and tell me"
+ }
+]

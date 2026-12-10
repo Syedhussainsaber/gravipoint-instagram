@@ -1,0 +1,7 @@
+Learn 1 function this week. Make it XLOOKUP.
+
+SUM, AVERAGE, IF, COUNTIF, XLOOKUP and TODAY cover most of what everyday spreadsheets need, in Excel or Google Sheets. Each has a copy-ready example on slide 2, like =COUNTIF(C:C,"Paid").
+
+Which of the 6 do you use the most? Tell me.
+
+#excel #googlesheets #spreadsheets #exceltips #productivity

@@ -1,0 +1,84 @@
+[
+ {
+  "type": "reelend",
+  "out": "content/day6/build/reel_end.png"
+ },
+ {
+  "type": "reelhook",
+  "out": "content/day6/build/r1_hook.png",
+  "tag": "Money",
+  "title": "9 ways to cut your **grocery bill**"
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day6/build/r1_frame.png",
+  "title": "Cut your **grocery bill**"
+ },
+ {
+  "type": "reelhook",
+  "out": "content/day6/build/r2_hook.png",
+  "tag": "Productivity",
+  "title": "Where do your **24 hours** actually go?"
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day6/build/r2_frame.png",
+  "title": "Where your **24 hours** go"
+ },
+ {
+  "type": "reelhook",
+  "out": "content/day6/build/r3_hook.png",
+  "tag": "AI",
+  "title": "Can you **trust** that AI answer?"
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day6/build/r3_frame.png",
+  "title": "Can you **trust** that AI answer?"
+ },
+ {
+  "type": "cover",
+  "out": "content/day6/build/p1_1.png",
+  "tag": "Career",
+  "title": "Deliver a talk with **confidence**",
+  "sub": "5 steps, from your one message to the Q&A."
+ },
+ {
+  "type": "cta",
+  "out": "content/day6/build/p1_3.png",
+  "share": "Send it to a friend with a presentation coming up"
+ },
+ {
+  "type": "cover",
+  "out": "content/day6/build/p2_1.png",
+  "tag": "Marketing",
+  "title": "9 social media habits for **small businesses**",
+  "sub": "Consistency beats volume."
+ },
+ {
+  "type": "cta",
+  "out": "content/day6/build/p2_3.png",
+  "share": "Send it to a small business owner"
+ },
+ {
+  "type": "story",
+  "out": "content/day6/build/s1.png",
+  "tag": "Quick quiz",
+  "title": "Which saves more at the shop: the sticker or the **price per kilo?**",
+  "options": [
+   "Sticker price",
+   "Price per kilo"
+  ],
+  "sub": "The answer is in today's money reel"
+ },
+ {
+  "type": "story",
+  "out": "content/day6/build/s3.png",
+  "tag": "Ask me",
+  "options": [
+   "Reply to this story and tell me"
+  ],
+  "title": "What's eating most of your **free time?**",
+  "sub": "Reply and tell me"
+ }
+]

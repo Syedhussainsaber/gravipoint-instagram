@@ -1,0 +1,86 @@
+[
+ {
+  "type": "reelend",
+  "out": "content/day4/build/reel_end.png"
+ },
+ {
+  "type": "reelhook",
+  "out": "content/day4/build/r1_hook.png",
+  "tag": "Money",
+  "title": "6 money **rules of thumb** worth knowing"
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day4/build/r1_frame.png",
+  "title": "6 money **rules of thumb**"
+ },
+ {
+  "type": "reelhook",
+  "out": "content/day4/build/r2_hook.png",
+  "tag": "Productivity",
+  "title": "Do the **quick wins** first"
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day4/build/r2_frame.png",
+  "title": "Effort vs **impact**"
+ },
+ {
+  "type": "reelhook",
+  "out": "content/day4/build/r3_hook.png",
+  "tag": "AI",
+  "title": "9 tasks you can hand to **AI** today"
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day4/build/r3_frame.png",
+  "title": "**9 tasks** to hand to AI"
+ },
+ {
+  "type": "cover",
+  "out": "content/day4/build/p1_1.png",
+  "tag": "Career",
+  "title": "Should you take **that job offer?**",
+  "sub": "Follow the arrows before you say yes."
+ },
+ {
+  "type": "cta",
+  "out": "content/day4/build/p1_3.png",
+  "share": "Send it to a friend weighing an offer"
+ },
+ {
+  "type": "cover",
+  "out": "content/day4/build/p2_1.png",
+  "tag": "Business",
+  "title": "**12 numbers** every business owner should track",
+  "sub": "Each one with the formula to work it out.",
+  "size": 92
+ },
+ {
+  "type": "cta",
+  "out": "content/day4/build/p2_3.png",
+  "share": "Send it to a founder friend"
+ },
+ {
+  "type": "story",
+  "out": "content/day4/build/s1.png",
+  "tag": "Quick quiz",
+  "title": "At 8% a year, how long until your money **doubles?**",
+  "options": [
+   "5 years",
+   "9 years",
+   "15 years"
+  ],
+  "sub": "The answer is in today's money reel"
+ },
+ {
+  "type": "story",
+  "out": "content/day4/build/s3.png",
+  "tag": "Ask me",
+  "options": [
+   "Reply to this story and tell me"
+  ],
+  "title": "What's one task you'd love to **hand to AI?**",
+  "sub": "Reply and I'll show you how"
+ }
+]

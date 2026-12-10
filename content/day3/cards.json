@@ -1,0 +1,85 @@
+[
+ {
+  "type": "reelend",
+  "out": "content/day3/build/reel_end.png"
+ },
+ {
+  "type": "reelhook",
+  "out": "content/day3/build/r1_hook.png",
+  "tag": "Money",
+  "title": "Build an **emergency fund** in 5 steps"
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day3/build/r1_frame.png",
+  "title": "Your **emergency fund**, step by step"
+ },
+ {
+  "type": "reelhook",
+  "out": "content/day3/build/r2_hook.png",
+  "tag": "Productivity",
+  "title": "Busy is not the same as **productive**"
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day3/build/r2_frame.png",
+  "title": "4 productivity myths, **busted**"
+ },
+ {
+  "type": "reelhook",
+  "out": "content/day3/build/r3_hook.png",
+  "tag": "Wellbeing",
+  "title": "9 habits for **better sleep** tonight"
+ },
+ {
+  "type": "reelframe",
+  "out": "content/day3/build/r3_frame.png",
+  "title": "**9 habits** for better sleep"
+ },
+ {
+  "type": "cover",
+  "out": "content/day3/build/p1_1.png",
+  "tag": "Career",
+  "title": "Never accept the **first offer** by default",
+  "sub": "Negotiation do's and don'ts that keep both sides happy."
+ },
+ {
+  "type": "cta",
+  "out": "content/day3/build/p1_3.png",
+  "share": "Send it to a friend negotiating a salary"
+ },
+ {
+  "type": "cover",
+  "out": "content/day3/build/p2_1.png",
+  "tag": "Business",
+  "title": "Should you **raise your prices?**",
+  "sub": "A 30-second flowchart for freelancers and small businesses."
+ },
+ {
+  "type": "cta",
+  "out": "content/day3/build/p2_3.png",
+  "share": "Send it to a freelancer who undercharges"
+ },
+ {
+  "type": "story",
+  "out": "content/day3/build/s1.png",
+  "tag": "Quick quiz",
+  "title": "How many months of costs is a **solid emergency fund?**",
+  "options": [
+   "1 month",
+   "3 months",
+   "12 months"
+  ],
+  "sub": "The answer is in today's money reel"
+ },
+ {
+  "type": "story",
+  "out": "content/day3/build/s3.png",
+  "tag": "Ask me",
+  "options": [
+   "Reply to this story and tell me"
+  ],
+  "title": "What time do you **actually** fall asleep?",
+  "sub": "Reply and tell me, no judgement"
+ }
+]
